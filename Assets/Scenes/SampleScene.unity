@@ -6643,6 +6643,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e16b35f4f2a0edb4abfdbea08a86c521, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EnemySpawner
+  GrassTilemap: {fileID: 1035463763}
+  EnemyPrefab: {fileID: 2213309920985801588, guid: 26c910706b4311e47971b1910c54b1c1, type: 3}
 --- !u!4 &1125710143
 Transform:
   m_ObjectHideFlags: 0
