@@ -4,6 +4,8 @@ public class EnemyHealth : MonoBehaviour
 {
     private int currentHealth;
     private int maximumHealth;
+
+    public EnemyDrop EnemyDrop;
     
     void Start()
     {
@@ -23,6 +25,7 @@ public class EnemyHealth : MonoBehaviour
 
         if (currentHealth == 0)
         {
+            EnemyDrop.SpawnTileOnEnemyDeath();
             Destroy(gameObject);
         }
     }
